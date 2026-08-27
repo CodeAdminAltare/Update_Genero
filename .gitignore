@@ -1,0 +1,45 @@
+# Bytecode y compilados
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales (venv, pipenv, poetry, conda)
+.venv/
+venv/
+ENV/
+env/
+.env/
+env.bak/
+venv.bak/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Distribuciones y builds (PyInstaller, wheel, setuptools)
+build/
+dist/
+*.spec
+*.egg-info/
+.eggs/
+
+# Logs y bases de datos locales
+*.log
+*.sqlite3
+*.db
+
+# Testing y cobertura (pytest, coverage)
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Configuración local de VS Code (opcional pero recomendado ignorar estados de depuración)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+#archivo de prueba
+prueba.js
